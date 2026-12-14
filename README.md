@@ -10,6 +10,8 @@
 
 Software Engineer at Accenture, previously Associate Software Engineer (April 2024 – June 2026).
 
+Earlier: Salesforce Trainee at Codleo Consulting (2023) and part-time Expert at Chegg (2022 – 2023).
+
 ## Featured project: OrderNest
 
 Order management and tracking for small shops, used live by a small shop. Spring Boot (Java 21), Spring Security + JWT, MongoDB, React, Docker and GitHub Actions.
@@ -18,7 +20,15 @@ Order management and tracking for small shops, used live by a small shop. Spring
 
 ## Open source
 
-**PennyWise AI** (Kotlin, Android): merged [a fix for account type loss during balance rebuilds](https://github.com/sarim2000/pennywiseai-tracker/pull/804), and [reported loan-total bugs](https://github.com/sarim2000/pennywiseai-tracker/issues/814).
+**PennyWise AI** (Kotlin, Android, 600+ stars)
+
+- [#804](https://github.com/sarim2000/pennywiseai-tracker/pull/804): fixed account type loss during balance rebuilds, with regression tests.
+- [#815](https://github.com/sarim2000/pennywiseai-tracker/pull/815): fixed loan-linked transactions being counted in budget and AI spend totals, a [bug I had reported](https://github.com/sarim2000/pennywiseai-tracker/issues/814).
+- [#821](https://github.com/sarim2000/pennywiseai-tracker/pull/821): unified transaction filtering across 21 call sites into one shared rule.
+
+**Quik SMS** (Kotlin, Android, 2.9k+ stars)
+
+- [#842](https://github.com/quik-sms/quik/pull/842): fixed the group-message switch resetting while typing in a new conversation.
 
 ## Skills
 
