@@ -16,7 +16,7 @@ Earlier: Salesforce Trainee at Codleo Consulting (2023) and part-time Expert at 
 
 Order management and tracking for small shops, used live by a small shop. Spring Boot (Java 21), Spring Security + JWT, MongoDB, React, Docker and GitHub Actions.
 
-[Live app](https://order-nest-theta.vercel.app/) · [Code](https://github.com/khushalmajoka/OrderNest)
+[Live app](https://myordernest.vercel.app/) · [Code](https://github.com/khushalmajoka/OrderNest)
 
 ## Open source
 
